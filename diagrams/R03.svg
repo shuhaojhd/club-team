@@ -1,1 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="办活动的泳道图。教室冲突就重选。材料被退回就修改，释放原来的教室。通过后还得由负责人点发布。" width="940" height="490" viewBox="0 0 940 490" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title>办活动的泳道图</title><defs><marker id="R03a0" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#2155c4"/></marker><marker id="R03a1" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#006d6a"/></marker><marker id="R03a2" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#a64919"/></marker><marker id="R03a3" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#7185a3"/></marker><marker id="R03a4" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#485f76"/></marker><marker id="R03a5" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#163d80"/></marker><marker id="R03a6" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#6940a2"/></marker></defs><rect width="940" height="490" fill="white" rx="10"/><rect x="14" y="15" width="912" height="115" rx="0" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5" /><rect x="14" y="15" width="105" height="115" rx="0" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="66.5" y="78.28" text-anchor="middle" font-size="17" font-weight="650" fill="#163d80">负责人</text><rect x="14" y="130" width="912" height="115" rx="0" fill="#fff" stroke="#d6e1f0" stroke-width="1.5" /><rect x="14" y="130" width="105" height="115" rx="0" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="66.5" y="193.28" text-anchor="middle" font-size="17" font-weight="650" fill="#163d80">系统</text><rect x="14" y="245" width="912" height="115" rx="0" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5" /><rect x="14" y="245" width="105" height="115" rx="0" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="66.5" y="308.28" text-anchor="middle" font-size="17" font-weight="650" fill="#163d80">审批老师</text><rect x="14" y="360" width="912" height="115" rx="0" fill="#fff" stroke="#d6e1f0" stroke-width="1.5" /><rect x="14" y="360" width="105" height="115" rx="0" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="66.5" y="423.28" text-anchor="middle" font-size="17" font-weight="650" fill="#163d80">学生</text><rect x="148" y="47.5" width="126" height="50" rx="10" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="211" y="78.28" text-anchor="middle" font-size="17" font-weight="650" fill="#2155c4">选教室送审</text><polygon points="211,146.5 287,187.5 211,228.5 135,187.5" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.6"/><text x="211" y="192.94" text-anchor="middle" font-size="16" font-weight="650" fill="#a64919">有冲突？</text><path d="M211 97.5L211 146.5" fill="none" stroke="#7185a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a3)" /><path d="M135 187.5L128 187.5L128 72.5L148 72.5" fill="none" stroke="#a64919" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a2)" /><text x="166" y="116.1" text-anchor="middle" font-size="15" font-weight="500" fill="#a64919">有，重选</text><path d="M211 228.5L211 302.5L300 302.5" fill="none" stroke="#2155c4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a0)" /><text x="240" y="259.6" text-anchor="middle" font-size="15" font-weight="500" fill="#2155c4">没有</text><polygon points="385,258.5 470,302.5 385,346.5 300,302.5" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.6"/><text x="385" y="307.94" text-anchor="middle" font-size="16" font-weight="650" fill="#a64919">审批通过？</text><path d="M385 258.5L385 72.5L274 72.5" fill="none" stroke="#a64919" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a2)" /><text x="323" y="113.44" text-anchor="middle" font-size="16" font-weight="500" fill="#a64919">退回修改</text><text x="325" y="192.6" text-anchor="middle" font-size="15" font-weight="500" fill="#a64919">释放场地</text><path d="M470 302.5L512 302.5L512 98.5" fill="none" stroke="#006d6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a1)" /><text x="543" y="286.94" text-anchor="middle" font-size="16" font-weight="500" fill="#006d6a">通过</text><rect x="458" y="47.5" width="108" height="50" rx="10" fill="#e5f7f2" stroke="#d6e1f0" stroke-width="1.5" /><text x="512" y="78.62" text-anchor="middle" font-size="18" font-weight="650" fill="#006d6a">发布</text><path d="M566 72.5L600 72.5L600 391.5" fill="none" stroke="#2155c4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a0)" /><rect x="552.5" y="392.5" width="95" height="50" rx="10" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="600" y="423.62" text-anchor="middle" font-size="18" font-weight="650" fill="#2155c4">报名</text><path d="M647 417.5L670 417.5L670 98.5" fill="none" stroke="#2155c4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a0)" /><rect x="613.5" y="47.5" width="113" height="50" rx="10" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="670" y="78.62" text-anchor="middle" font-size="18" font-weight="650" fill="#2155c4">开启签到</text><path d="M727 72.5L768 72.5L768 391.5" fill="none" stroke="#006d6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a1)" /><rect x="721" y="392.5" width="94" height="50" rx="10" fill="#e5f7f2" stroke="#d6e1f0" stroke-width="1.5" /><text x="768" y="423.62" text-anchor="middle" font-size="18" font-weight="650" fill="#006d6a">签到</text><path d="M815 417.5L910 417.5L910 98.5" fill="none" stroke="#2155c4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a0)" /><rect x="816" y="47.5" width="104" height="50" rx="10" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="868" y="78.62" text-anchor="middle" font-size="18" font-weight="650" fill="#2155c4">结束活动</text><path d="M844 97.5L844 161.5" fill="none" stroke="#006d6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R03a1)" /><rect x="783" y="162.5" width="112" height="50" rx="10" fill="#e5f7f2" stroke="#d6e1f0" stroke-width="1.5" /><text x="839" y="193.62" text-anchor="middle" font-size="18" font-weight="650" fill="#006d6a">自动记分</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<defs>
+  <marker id="R03a0" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#2155c4"/></marker>
+  <marker id="R03a1" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#006d6a"/></marker>
+  <marker id="R03a2" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#a64919"/></marker>
+  <marker id="R03a3" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#7185a3"/></marker>
+</defs>
+<rect width="1120" height="590" fill="#ffffff" rx="10"/>
+
+<text x="16" y="28" font-size="15" font-weight="700" fill="#163d80">R03 办活动改进泳道图（终稿 · 含15-30分钟间隔查重、先内容后场地双审、锁场前二次查重与到期/取消释放）</text>
+
+<!-- 5 Swimlanes (y=44..534, height 98 each) -->
+<rect x="16" y="44" width="1088" height="98" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="44" width="116" height="98" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="74" y="98" text-anchor="middle" font-size="15.5" font-weight="700" fill="#163d80">社团负责人</text>
+
+<rect x="16" y="142" width="1088" height="98" fill="#ffffff" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="142" width="116" height="98" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="74" y="196" text-anchor="middle" font-size="15.5" font-weight="700" fill="#163d80">系统</text>
+
+<rect x="16" y="240" width="1088" height="98" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="240" width="116" height="98" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="74" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="#163d80">院/社团联/团委</text>
+<text x="74" y="305" text-anchor="middle" font-size="12" fill="#485f76">先审内容合规</text>
+
+<rect x="16" y="338" width="1088" height="98" fill="#ffffff" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="338" width="116" height="98" fill="#fff2e4" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="74" y="382" text-anchor="middle" font-size="14.5" font-weight="700" fill="#a64919">场地老师</text>
+<text x="74" y="403" text-anchor="middle" font-size="12" fill="#7c3a16">再审场地资源</text>
+
+<rect x="16" y="436" width="1088" height="98" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="436" width="116" height="98" fill="#e5f7f2" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="74" y="490" text-anchor="middle" font-size="15.5" font-weight="700" fill="#006d6a">学生</text>
+
+<!-- Step 1 -->
+<rect x="150" y="64" width="146" height="58" rx="9" fill="#eaf2ff" stroke="#2155c4" stroke-width="1.6"/>
+<text x="223" y="88" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2155c4">1. 填策划并选教室</text>
+<text x="223" y="108" text-anchor="middle" font-size="12" fill="#485f76">送审（P03·UC10）</text>
+
+<path d="M223 122 L223 153" fill="none" stroke="#2155c4" stroke-width="2" marker-end="url(#R03a0)"/>
+
+<!-- Diamond 1 -->
+<polygon points="223,153 310,191 223,229 136,191" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.6"/>
+<text x="223" y="187" text-anchor="middle" font-size="12.5" font-weight="700" fill="#a64919">字段及已锁场</text>
+<text x="223" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#a64919">(含间隔)冲突？</text>
+
+<path d="M136 191 L124 191 L124 93 L150 93" fill="none" stroke="#a64919" stroke-width="2" marker-end="url(#R03a2)"/>
+<rect x="134" y="128" width="84" height="19" rx="4" fill="#fff2e4" stroke="#e6aa70"/>
+<text x="176" y="141" text-anchor="middle" font-size="11" font-weight="700" fill="#a64919">有：保输入重选</text>
+
+<path d="M223 229 L223 289 L292 289" fill="none" stroke="#2155c4" stroke-width="2" marker-end="url(#R03a0)"/>
+<text x="232" y="258" text-anchor="start" font-size="12" font-weight="600" fill="#2155c4">无(暂未锁场)</text>
+
+<!-- Diamond 2: Content Approval -->
+<polygon points="366,252 440,289 366,326 292,289" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.6"/>
+<text x="366" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#a64919">2. 内容合规</text>
+<text x="366" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#a64919">审批通过？</text>
+
+<path d="M366 252 L366 93 L296 93" fill="none" stroke="#a64919" stroke-width="1.9" marker-end="url(#R03a2)"/>
+<text x="331" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a64919">退回写原因</text>
+
+<path d="M366 326 L366 387 L410 387" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R03a1)"/>
+<text x="390" y="352" text-anchor="middle" font-size="12" font-weight="600" fill="#006d6a">通过</text>
+
+<!-- Diamond 3: Venue Teacher Approval + Second Conflict Check -->
+<polygon points="494,348 578,387 494,426 410,387" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.6"/>
+<text x="494" y="382" text-anchor="middle" font-size="12.5" font-weight="700" fill="#a64919">3. 场地审核通过</text>
+<text x="494" y="399" text-anchor="middle" font-size="12" font-weight="700" fill="#a64919">&amp; 二次查重无冲突？</text>
+
+<path d="M494 348 L494 220" fill="none" stroke="#a64919" stroke-width="1.9" marker-end="url(#R03a2)"/>
+<text x="502" y="286" text-anchor="start" font-size="11.5" font-weight="700" fill="#a64919">未过/冲突</text>
+<rect x="432" y="156" width="124" height="64" rx="8" fill="#fff2e4" stroke="#a64919" stroke-width="1.4"/>
+<text x="494" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#a64919">冲突/退回处理</text>
+<text x="494" y="194" text-anchor="middle" font-size="11" fill="#7c3a16">写原因·作废/释场</text>
+<text x="494" y="210" text-anchor="middle" font-size="11" fill="#7c3a16">靠后者优先换场</text>
+<path d="M494 156 L494 74 L296 74" fill="none" stroke="#a64919" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#R03a2)"/>
+
+<!-- Pass -> Lock Room (with note: cancel releases immediately, end time auto-releases) -->
+<path d="M578 387 L624 387 L624 222" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R03a1)"/>
+<text x="602" y="376" text-anchor="middle" font-size="12" font-weight="600" fill="#006d6a">通过</text>
+
+<rect x="562" y="154" width="126" height="72" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.5"/>
+<text x="625" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#006d6a">4. 正式锁定场地</text>
+<text x="625" y="192" text-anchor="middle" font-size="10.8" fill="#485f76">进入“待发布”</text>
+<text x="625" y="207" text-anchor="middle" font-size="10.3" fill="#006d6a">到预约结束自动释场</text>
+<text x="625" y="220" text-anchor="middle" font-size="10.3" fill="#a64919">活动取消则即时释场</text>
+
+<path d="M625 154 L625 122" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R03a1)"/>
+<rect x="572" y="66" width="106" height="56" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.5"/>
+<text x="625" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#006d6a">5. 发布活动</text>
+<text x="625" y="110" text-anchor="middle" font-size="11.5" fill="#485f76">P05 · UC07</text>
+
+<path d="M678 94 L710 94 L710 456" fill="none" stroke="#2155c4" stroke-width="2" marker-end="url(#R03a0)"/>
+<rect x="660" y="456" width="102" height="56" rx="9" fill="#eaf2ff" stroke="#2155c4" stroke-width="1.5"/>
+<text x="711" y="480" text-anchor="middle" font-size="14" font-weight="700" fill="#2155c4">6. 在线报名</text>
+<text x="711" y="500" text-anchor="middle" font-size="11.5" fill="#485f76">限额防重·P06</text>
+
+<path d="M762 484 L792 484 L792 122" fill="none" stroke="#2155c4" stroke-width="2" marker-end="url(#R03a0)"/>
+<rect x="734" y="66" width="118" height="56" rx="9" fill="#eaf2ff" stroke="#2155c4" stroke-width="1.5"/>
+<text x="793" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#2155c4">7. 开启签到</text>
+<text x="793" y="110" text-anchor="middle" font-size="11.5" fill="#485f76">可选签退·P05</text>
+
+<path d="M852 94 L878 94 L878 456" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R03a1)"/>
+<rect x="816" y="456" width="124" height="56" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.5"/>
+<text x="878" y="480" text-anchor="middle" font-size="13.5" font-weight="700" fill="#006d6a">8. 签到/签退</text>
+<text x="878" y="500" text-anchor="middle" font-size="11.5" fill="#485f76">漏签可申请补登</text>
+
+<path d="M940 484 L966 484 L966 122" fill="none" stroke="#2155c4" stroke-width="2" marker-end="url(#R03a0)"/>
+<rect x="910" y="66" width="114" height="56" rx="9" fill="#eaf2ff" stroke="#2155c4" stroke-width="1.5"/>
+<text x="967" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#2155c4">9. 结束活动</text>
+<text x="967" y="110" text-anchor="middle" font-size="11.5" fill="#485f76">P05 · UC11</text>
+
+<path d="M1024 94 L1046 94 L1046 156" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R03a1)"/>
+<rect x="974" y="156" width="122" height="70" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.6"/>
+<text x="1035" y="177" text-anchor="middle" font-size="12.5" font-weight="700" fill="#006d6a">10. 自动记分与报表</text>
+<text x="1035" y="195" text-anchor="middle" font-size="10.8" fill="#485f76">按类型时长幂等记分</text>
+<text x="1035" y="211" text-anchor="middle" font-size="10.8" fill="#006d6a">更新P08供老师筛选</text>
+<text x="1035" y="223" text-anchor="middle" font-size="10.2" fill="#485f76">(补登审核后可补发)</text>
+
+<path d="M1035 226 L1035 456" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R03a1)"/>
+<rect x="976" y="456" width="118" height="56" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.5"/>
+<text x="1035" y="479" text-anchor="middle" font-size="13" font-weight="700" fill="#006d6a">11. 查分与评价</text>
+<text x="1035" y="499" text-anchor="middle" font-size="11" fill="#485f76">仅到场者可评</text>
+
+<!-- Footer -->
+<rect x="16" y="546" width="1088" height="32" rx="6" fill="#f6f9fe" stroke="#d6e1f0"/>
+<text x="30" y="567" font-size="12" fill="#485f76">注：①场地按预约结束时间独立自动释场(不依赖点结束活动)，取消则即时释场；②取消/变更/退报/补登/年审不通过等异常详列正文表3-2，不挤占主图。</text>
+</svg>

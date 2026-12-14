@@ -1,1 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="注册和年审泳道图。新社团看能否展示。老社团查今年的年审结果，再确认去年的记录还在。" width="940" height="414" viewBox="0 0 940 414" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title>注册和年审泳道图</title><defs><marker id="R04a0" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#2155c4"/></marker><marker id="R04a1" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#006d6a"/></marker><marker id="R04a2" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#a64919"/></marker><marker id="R04a3" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#7185a3"/></marker><marker id="R04a4" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#485f76"/></marker><marker id="R04a5" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#163d80"/></marker><marker id="R04a6" markerWidth="7" markerHeight="7" refX="6.6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#6940a2"/></marker></defs><rect width="940" height="414" fill="white" rx="10"/><rect x="14" y="15" width="912" height="128" rx="0" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5" /><rect x="14" y="15" width="118" height="128" rx="0" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="73" y="84.78" text-anchor="middle" font-size="17" font-weight="650" fill="#163d80">负责人</text><rect x="14" y="143" width="912" height="128" rx="0" fill="#fff" stroke="#d6e1f0" stroke-width="1.5" /><rect x="14" y="143" width="118" height="128" rx="0" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="73" y="212.78" text-anchor="middle" font-size="17" font-weight="650" fill="#163d80">审批老师</text><rect x="14" y="271" width="912" height="128" rx="0" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5" /><rect x="14" y="271" width="118" height="128" rx="0" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="73" y="340.78" text-anchor="middle" font-size="17" font-weight="650" fill="#163d80">系统</text><rect x="156.5" y="27.5" width="161" height="45" rx="10" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="237" y="56.12" text-anchor="middle" font-size="18" font-weight="650" fill="#2155c4">新社团注册</text><rect x="156.5" y="85.5" width="161" height="45" rx="10" fill="#e5f7f2" stroke="#d6e1f0" stroke-width="1.5" /><text x="237" y="114.12" text-anchor="middle" font-size="18" font-weight="650" fill="#006d6a">老社团年审</text><path d="M318 50L362 50L362 79L402 79" fill="none" stroke="#7185a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a3)" /><path d="M318 108L362 108L362 79L402 79" fill="none" stroke="#7185a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a3)" /><rect x="402" y="50" width="170" height="58" rx="10" fill="#f3f7fe" stroke="#d6e1f0" stroke-width="1.5" /><text x="487" y="85.12" text-anchor="middle" font-size="18" font-weight="650" fill="#163d80">提交对应材料</text><path d="M487 108L487 165" fill="none" stroke="#7185a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a3)" /><polygon points="487,165 570,207 487,249 404,207" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.6"/><text x="487" y="212.44" text-anchor="middle" font-size="16" font-weight="650" fill="#a64919">通过？</text><path d="M570 207L756 207L756 108" fill="none" stroke="#a64919" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a2)" /><text x="657" y="196.44" text-anchor="middle" font-size="16" font-weight="500" fill="#a64919">退回，写原因</text><rect x="670" y="50" width="172" height="58" rx="10" fill="#fff2e4" stroke="#d6e1f0" stroke-width="1.5" /><text x="756" y="85.12" text-anchor="middle" font-size="18" font-weight="650" fill="#a64919">看意见，补材料</text><path d="M670 79L572 79" fill="none" stroke="#a64919" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a2)" /><path d="M487 249L487 307" fill="none" stroke="#006d6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a1)" /><text x="519" y="277.44" text-anchor="middle" font-size="16" font-weight="500" fill="#006d6a">通过</text><rect x="400" y="307" width="174" height="56" rx="10" fill="#e5f7f2" stroke="#d6e1f0" stroke-width="1.5" /><text x="487" y="341.12" text-anchor="middle" font-size="18" font-weight="650" fill="#006d6a">按申请类型归档</text><path d="M400 335L314 335" fill="none" stroke="#2155c4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a0)" /><rect x="150" y="305" width="164" height="60" rx="10" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5" /><text x="232" y="341.12" text-anchor="middle" font-size="18" font-weight="650" fill="#2155c4">公开社团档案</text><path d="M574 335L685 335" fill="none" stroke="#006d6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" marker-end="url(#R04a1)" /><rect x="685" y="305" width="218" height="60" rx="10" fill="#e5f7f2" stroke="#d6e1f0" stroke-width="1.5" /><text x="794" y="341.12" text-anchor="middle" font-size="18" font-weight="650" fill="#006d6a">更新本年度年审记录</text><text x="357" y="323.44" text-anchor="middle" font-size="16" font-weight="500" fill="#2155c4">注册</text><text x="632" y="323.44" text-anchor="middle" font-size="16" font-weight="500" fill="#006d6a">年审</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<defs>
+  <marker id="R04a0" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#2155c4"/></marker>
+  <marker id="R04a1" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#006d6a"/></marker>
+  <marker id="R04a2" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#a64919"/></marker>
+  <marker id="R04a3" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7L1.3 3.5Z" fill="#7185a3"/></marker>
+</defs>
+<rect width="980" height="470" fill="#ffffff" rx="10"/>
+
+<text x="16" y="28" font-size="15" font-weight="700" fill="#163d80">R04 社团注册和年审泳道图（修订版 · 补齐两类材料清单、历年留痕与审核意见权限边界）</text>
+
+<!-- 3 Swimlanes (y=44..416, height 124 each) -->
+<rect x="16" y="44" width="948" height="124" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="44" width="118" height="124" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="75" y="111" text-anchor="middle" font-size="16" font-weight="700" fill="#163d80">社团负责人</text>
+
+<rect x="16" y="168" width="948" height="124" fill="#ffffff" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="168" width="118" height="124" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="75" y="224" text-anchor="middle" font-size="15.5" font-weight="700" fill="#163d80">社团联/团委</text>
+<text x="75" y="246" text-anchor="middle" font-size="13" fill="#485f76">审核台 P04</text>
+
+<rect x="16" y="292" width="948" height="124" fill="#f6f9fe" stroke="#d6e1f0" stroke-width="1.5"/>
+<rect x="16" y="292" width="118" height="124" fill="#eaf2ff" stroke="#d6e1f0" stroke-width="1.5"/>
+<text x="75" y="359" text-anchor="middle" font-size="16" font-weight="700" fill="#163d80">系统</text>
+
+<!-- Branch A & B boxes -->
+<rect x="150" y="54" width="234" height="48" rx="9" fill="#eaf2ff" stroke="#2155c4" stroke-width="1.5"/>
+<text x="267" y="75" text-anchor="middle" font-size="14" font-weight="700" fill="#2155c4">新社团注册（P02）</text>
+<text x="267" y="94" text-anchor="middle" font-size="11.2" fill="#485f76">章程/发起人/导师同意书/申请书/规划</text>
+
+<rect x="150" y="110" width="234" height="48" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.5"/>
+<text x="267" y="131" text-anchor="middle" font-size="14" font-weight="700" fill="#006d6a">老社团年审（P02）</text>
+<text x="267" y="150" text-anchor="middle" font-size="11.2" fill="#485f76">总结/台账/财务/成员/下学期计划</text>
+
+<!-- Merge to Submit -->
+<path d="M384 78 L412 78 L412 106 L440 106" fill="none" stroke="#7185a3" stroke-width="2" marker-end="url(#R04a3)"/>
+<path d="M384 134 L412 134 L412 106" fill="none" stroke="#7185a3" stroke-width="2"/>
+
+<rect x="440" y="78" width="166" height="56" rx="9" fill="#f3f7fe" stroke="#2155c4" stroke-width="1.5"/>
+<text x="523" y="103" text-anchor="middle" font-size="15" font-weight="700" fill="#163d80">提交对应材料</text>
+<text x="523" y="123" text-anchor="middle" font-size="12" fill="#485f76">标明注册/年审与年度</text>
+
+<!-- Submit -> Teacher Decision -->
+<path d="M523 134 L523 188" fill="none" stroke="#7185a3" stroke-width="2" marker-end="url(#R04a3)"/>
+<polygon points="523,188 614,230 523,272 432,230" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.6"/>
+<text x="523" y="235" text-anchor="middle" font-size="15.5" font-weight="700" fill="#a64919">审核通过？</text>
+
+<!-- Reject loop -->
+<path d="M614 230 L802 230 L802 134" fill="none" stroke="#a64919" stroke-width="2" marker-end="url(#R04a2)"/>
+<text x="708" y="220" text-anchor="middle" font-size="14" font-weight="600" fill="#a64919">退回（原因必填）</text>
+
+<rect x="708" y="78" width="188" height="56" rx="9" fill="#fff2e4" stroke="#e6aa70" stroke-width="1.5"/>
+<text x="802" y="103" text-anchor="middle" font-size="14.5" font-weight="700" fill="#a64919">看退回原因并补交</text>
+<text x="802" y="123" text-anchor="middle" font-size="11.8" fill="#7c3a16">留存历次审核记录·T02</text>
+<path d="M708 106 L606 106" fill="none" stroke="#a64919" stroke-width="2" marker-end="url(#R04a2)"/>
+
+<!-- Pass -> System Archive by Type -->
+<path d="M523 272 L523 324" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R04a1)"/>
+<text x="550" y="302" text-anchor="middle" font-size="14" font-weight="600" fill="#006d6a">通过</text>
+
+<rect x="436" y="324" width="174" height="56" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.6"/>
+<text x="523" y="357" text-anchor="middle" font-size="15.5" font-weight="700" fill="#006d6a">按申请类型归档</text>
+
+<!-- Archive Left: Register -->
+<path d="M436 352 L364 352" fill="none" stroke="#2155c4" stroke-width="2" marker-end="url(#R04a0)"/>
+<text x="400" y="342" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2155c4">注册</text>
+<rect x="150" y="318" width="214" height="72" rx="9" fill="#eaf2ff" stroke="#2155c4" stroke-width="1.5"/>
+<text x="257" y="344" text-anchor="middle" font-size="15" font-weight="700" fill="#2155c4">公开社团档案</text>
+<text x="257" y="365" text-anchor="middle" font-size="12" fill="#485f76">学生在 P01 社团大厅可查</text>
+<text x="257" y="382" text-anchor="middle" font-size="11.5" fill="#485f76">（FR01 / FR04 · T01 / T04）</text>
+
+<!-- Archive Right: Annual Review -->
+<path d="M610 352 L674 352" fill="none" stroke="#006d6a" stroke-width="2" marker-end="url(#R04a1)"/>
+<text x="642" y="342" text-anchor="middle" font-size="13.5" font-weight="600" fill="#006d6a">年审</text>
+<rect x="674" y="312" width="272" height="84" rx="9" fill="#e5f7f2" stroke="#006d6a" stroke-width="1.5"/>
+<text x="810" y="336" text-anchor="middle" font-size="14.5" font-weight="700" fill="#006d6a">新增本年度年审记录（保留历年）</text>
+<text x="810" y="357" text-anchor="middle" font-size="11.8" fill="#163d80">往年意见权限：负责人/社团联/团委可见</text>
+<text x="810" y="376" text-anchor="middle" font-size="11.8" fill="#a64919">普通学生仅在P01看公开年审状态(不看意见)</text>
+<text x="810" y="391" text-anchor="middle" font-size="11" fill="#485f76">（FR03 / FR04 · T03）</text>
+
+<!-- Footer -->
+<rect x="16" y="428" width="948" height="30" rx="6" fill="#f6f9fe" stroke="#d6e1f0"/>
+<text x="30" y="448" font-size="12.5" fill="#485f76">图 R04 · 保持与仓库原版 R04 相同横向三泳道配色，补充真实调研确认的注册/年审材料清单与审核意见权限边界。</text>
+</svg>
